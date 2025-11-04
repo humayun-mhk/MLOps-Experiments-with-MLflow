@@ -1,0 +1,14 @@
+artifact_uri: file:///F:/MLOPS/MLFlow/MLFLOW/src/mlruns/597201160438158998/11c4997ffb7247d4b89b7e8b4d31925d/artifacts
+end_time: 1762258069242
+entry_point_name: ''
+experiment_id: '597201160438158998'
+lifecycle_stage: active
+run_id: 11c4997ffb7247d4b89b7e8b4d31925d
+run_name: fortunate-dove-52
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1762258069178
+status: 3
+tags: []
+user_id: humay_0to04r7

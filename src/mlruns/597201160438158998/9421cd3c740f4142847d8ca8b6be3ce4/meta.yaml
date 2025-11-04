@@ -1,0 +1,14 @@
+artifact_uri: file:///F:/MLOPS/MLFlow/MLFLOW/src/mlruns/597201160438158998/9421cd3c740f4142847d8ca8b6be3ce4/artifacts
+end_time: 1762258068728
+entry_point_name: ''
+experiment_id: '597201160438158998'
+lifecycle_stage: active
+run_id: 9421cd3c740f4142847d8ca8b6be3ce4
+run_name: unruly-hare-123
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1762258068653
+status: 3
+tags: []
+user_id: humay_0to04r7

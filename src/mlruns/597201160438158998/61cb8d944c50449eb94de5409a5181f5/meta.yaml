@@ -1,0 +1,14 @@
+artifact_uri: file:///F:/MLOPS/MLFlow/MLFLOW/src/mlruns/597201160438158998/61cb8d944c50449eb94de5409a5181f5/artifacts
+end_time: 1762258078546
+entry_point_name: ''
+experiment_id: '597201160438158998'
+lifecycle_stage: active
+run_id: 61cb8d944c50449eb94de5409a5181f5
+run_name: bright-stag-885
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1762258058843
+status: 3
+tags: []
+user_id: humay_0to04r7

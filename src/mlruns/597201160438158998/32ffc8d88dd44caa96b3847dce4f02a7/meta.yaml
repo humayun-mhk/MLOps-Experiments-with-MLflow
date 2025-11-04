@@ -1,0 +1,14 @@
+artifact_uri: file:///F:/MLOPS/MLFlow/MLFLOW/src/mlruns/597201160438158998/32ffc8d88dd44caa96b3847dce4f02a7/artifacts
+end_time: 1762258069100
+entry_point_name: ''
+experiment_id: '597201160438158998'
+lifecycle_stage: active
+run_id: 32ffc8d88dd44caa96b3847dce4f02a7
+run_name: youthful-bat-710
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1762258069025
+status: 3
+tags: []
+user_id: humay_0to04r7

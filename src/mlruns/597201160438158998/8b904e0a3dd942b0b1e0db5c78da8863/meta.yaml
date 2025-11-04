@@ -1,0 +1,14 @@
+artifact_uri: file:///F:/MLOPS/MLFlow/MLFLOW/src/mlruns/597201160438158998/8b904e0a3dd942b0b1e0db5c78da8863/artifacts
+end_time: 1762258069319
+entry_point_name: ''
+experiment_id: '597201160438158998'
+lifecycle_stage: active
+run_id: 8b904e0a3dd942b0b1e0db5c78da8863
+run_name: righteous-trout-607
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1762258069250
+status: 3
+tags: []
+user_id: humay_0to04r7

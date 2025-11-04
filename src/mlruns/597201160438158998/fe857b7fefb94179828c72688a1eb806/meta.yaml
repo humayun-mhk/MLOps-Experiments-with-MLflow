@@ -1,0 +1,14 @@
+artifact_uri: file:///F:/MLOPS/MLFlow/MLFLOW/src/mlruns/597201160438158998/fe857b7fefb94179828c72688a1eb806/artifacts
+end_time: 1762258069008
+entry_point_name: ''
+experiment_id: '597201160438158998'
+lifecycle_stage: active
+run_id: fe857b7fefb94179828c72688a1eb806
+run_name: overjoyed-flea-852
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1762258068899
+status: 3
+tags: []
+user_id: humay_0to04r7

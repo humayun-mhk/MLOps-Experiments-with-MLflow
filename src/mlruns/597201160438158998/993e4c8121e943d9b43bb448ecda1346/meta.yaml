@@ -1,0 +1,14 @@
+artifact_uri: file:///F:/MLOPS/MLFlow/MLFLOW/src/mlruns/597201160438158998/993e4c8121e943d9b43bb448ecda1346/artifacts
+end_time: 1762258069378
+entry_point_name: ''
+experiment_id: '597201160438158998'
+lifecycle_stage: active
+run_id: 993e4c8121e943d9b43bb448ecda1346
+run_name: sneaky-hawk-233
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1762258069326
+status: 3
+tags: []
+user_id: humay_0to04r7
